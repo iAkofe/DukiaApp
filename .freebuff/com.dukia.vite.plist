@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.dukia.vite</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/sh</string>
+        <string>-c</string>
+        <string>cd /Users/akofe/Documents/Websites/DukiaApp &amp;&amp; /opt/homebrew/bin/node node_modules/vite/bin/vite.js --port 5174 --host</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/akofe/Documents/Websites/DukiaApp</string>
+    <key>StandardOutPath</key>
+    <string>/Users/akofe/Documents/Websites/DukiaApp/.freebuff/preview-59d0635b-26b4-4d81-93af-4dba8639c55c.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/akofe/Documents/Websites/DukiaApp/.freebuff/preview-59d0635b-26b4-4d81-93af-4dba8639c55c.log</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>
